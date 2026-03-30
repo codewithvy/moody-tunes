@@ -177,7 +177,7 @@ def results():
             "max_tokens": 100,
             "messages": [{
                 "role": "user",
-                "content": f"Based on these top songs someone listened to this month, give me ONE mood word within the following options: Melancholy, Euphoric, Romantic, Intense, Dreamy, Nostalgic. Just the single word, nothing else.\n\n{track_text}"
+                "content": f"Based on these top songs someone listened to this month, give me ONE mood . For example: Melancholy, Euphoric, Romantic, Intense, Dreamy, Nostalgic. Just the single word, nothing else.\n\n{track_text}"
             }]
         }
     )
